@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Detail</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: race-day bold; a daily car-spotting game with paddock swagger.
+   IDEA: the pit wall: a white-framed photo like a pit board, guesses kept on a lap chart.
+   PICTURE: the mystery photo, full width in a thick white frame on the red ground.
+   COLOUR and TYPE: racing red ground edge to edge (both themes), near-black boards, white type, flag yellow for "close", green only for a match; Big Shoulders Display + Inter.
+   LAYOUT: header, photo, then guess box beside the lap chart; they stack on phones. */
+:root{color-scheme:dark;--red:#b8101f;--ink:#141414;--pink:#ffc2c7;--soft:#ffd9dc;--yel:#ffd23f;--go:#17803d}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--red);color:#fff;font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:22px max(4vw,16px) 40px;display:flex;flex-direction:column;gap:22px}
+header{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 22px}
+.mark{font:900 40px/1 "Big Shoulders Display",sans-serif;text-transform:uppercase;margin-right:auto}
+.mark i{color:var(--yel);font-style:normal}
+.round{font:800 22px "Big Shoulders Display",sans-serif}
+nav{display:flex;gap:6px;flex-wrap:wrap}
+.nb{min-height:44px;padding:0 14px;background:none;border:0;border-bottom:3px solid rgba(255,255,255,.35);color:#fff;font-weight:600;cursor:pointer}
+.nb:hover{border-color:#fff}
+.frame{position:relative;overflow:hidden;border:10px solid #fff;border-radius:6px;background:#111;aspect-ratio:var(--ar,1.6);width:min(100%,calc(62vh * var(--ar,1.6)));margin-inline:auto;box-shadow:0 24px 48px -24px rgba(40,0,6,.7)}
+.frame img{position:absolute;inset:0;width:100%;height:100%;transform-origin:0 0;transition:transform 1.1s cubic-bezier(.2,.75,.15,1),opacity .4s;opacity:0}
+.frame img.loaded{opacity:1}
+.dev{position:absolute;inset:0;display:grid;place-items:center;color:#c8ccd1;font-size:15px}
+.credit{margin:10px auto 0;font-size:13px;color:var(--soft);width:min(100%,calc(62vh * var(--ar,1.6)))}
+.credit a{color:#fff}
+.lower{display:flex;flex-wrap:wrap;gap:8px 32px;align-items:flex-start;margin-top:4px}
+.left{flex:1 1 340px;display:flex;flex-direction:column;gap:10px}
+.right{flex:1.4 1 460px;display:flex;flex-direction:column;gap:10px}
+h1{margin:0;font:900 56px/.95 "Big Shoulders Display",sans-serif;text-transform:uppercase;text-wrap:balance}
+.lede{margin:8px 0 0;color:#ffe3e5}
+form{position:relative;display:flex;gap:8px;margin-top:14px}
+#q{flex:1;min-height:54px;border:0;border-radius:6px;padding:0 16px;font-size:17px;color:var(--ink);background:#fff}
+#yr{flex:none;width:auto;min-height:54px;border:0;border-radius:6px;padding:0 32px 0 14px;font-size:17px;color:var(--ink);cursor:pointer;-webkit-appearance:none;appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23141414' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 12px center}
+#yr:disabled{color:#8a8f96;opacity:1;cursor:default}
+.go{min-height:54px;padding:0 22px;border:0;border-radius:6px;background:var(--ink);color:var(--yel);font:900 24px "Big Shoulders Display",sans-serif;letter-spacing:.04em;cursor:pointer}
+.go:disabled{opacity:.5;cursor:default}
+#list{position:absolute;z-index:5;left:0;right:0;top:60px;margin:0;padding:6px;list-style:none;background:#fff;color:var(--ink);border-radius:8px;box-shadow:0 18px 36px -12px rgba(20,0,4,.6);max-height:330px;overflow:auto}
+#list:empty{display:none}
+#list li{padding:10px 12px;border-radius:6px;cursor:pointer;display:flex;justify-content:space-between;gap:10px}
+#list li span{color:#5b6169;font-size:14px;white-space:nowrap}
+#list li[aria-selected=true]{background:#ffe3e5}
+.skip{align-self:flex-start;background:none;border:0;padding:0;min-height:44px;color:#fff;text-decoration:underline;font-size:15px;cursor:pointer}
+.chart{display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
+.chart b{font:800 22px "Big Shoulders Display",sans-serif;letter-spacing:.06em;text-transform:uppercase}
+.count{font:900 64px/.8 "Big Shoulders Display",sans-serif}
+.count small{font-size:30px;color:#ff9aa3}
+.tr{display:grid;grid-template-columns:40px minmax(0,2fr) repeat(3,minmax(0,1fr));gap:12px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.35);align-items:center}
+.tr.hd{padding:8px 0;border-bottom:2px solid #fff;font-size:13px;color:var(--soft)}
+.tr.wide{grid-template-columns:40px minmax(0,1fr)}
+.n{font:900 20px "Big Shoulders Display",sans-serif;color:var(--yel)}
+.tr.blank .n{color:var(--pink)}
+.nm{font:900 26px/1.05 "Big Shoulders Display",sans-serif;text-transform:uppercase}
+.no{color:var(--pink)}
+.hit{justify-self:start;background:var(--go);border-radius:4px;padding:3px 9px;font-weight:700;white-space:nowrap}
+.near{color:var(--yel);font-weight:700;white-space:nowrap}
+.far{color:var(--pink);white-space:nowrap}
+.win{justify-self:start;background:var(--go);border-radius:4px;padding:4px 10px}
+@media(max-width:560px){h1{font-size:46px}.count{font-size:48px}.count small{font-size:24px}.tr{grid-template-columns:28px minmax(0,1.6fr) repeat(2,minmax(0,1fr));gap:8px}.tr .mk{display:none}.nm{font-size:20px}.tr.wide{grid-template-columns:28px minmax(0,1fr)}#yr{padding:0 28px 0 10px;background-position:right 10px center}.go{padding:0 16px}}
+.flag{font:800 16px "Big Shoulders Display",sans-serif;letter-spacing:.08em;color:var(--yel);text-transform:uppercase}
+dl.facts{margin:10px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+dl.facts dt{font-size:12px;color:var(--soft)}
+dl.facts dd{margin:0;font:800 20px/1.15 "Big Shoulders Display",sans-serif}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.acts>*{flex:1 1 150px}
+.ghost{min-height:54px;border:0;border-radius:6px;background:#fff;color:var(--ink);font:900 22px "Big Shoulders Display",sans-serif;letter-spacing:.04em;cursor:pointer;box-shadow:0 10px 22px -14px rgba(20,0,4,.8)}
+.ghost:hover{background:#ffe3e5}
+.next{margin:4px 0 0;color:#ffe3e5}
+.next b{font:900 24px "Big Shoulders Display",sans-serif;color:#fff;font-variant-numeric:tabular-nums}
+#copied{font-size:14px;color:var(--yel);min-height:1.5em;margin:6px 0 0}
+textarea.fb{width:100%;font:14px/1.4 ui-monospace,monospace;border-radius:6px;padding:8px;border:0;color:var(--ink)}
+dialog{border:0;border-radius:8px;padding:22px;max-width:min(520px,92vw);width:100%;background:#fff;color:var(--ink);box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}
+dialog::backdrop{background:rgba(20,0,4,.6)}
+dialog h2{font:900 34px/1 "Big Shoulders Display",sans-serif;text-transform:uppercase;margin:0 0 12px}
+dialog ul{padding-left:20px}dialog li{margin:6px 0}
+.x{float:right;border:0;background:none;min-height:44px;min-width:44px;text-decoration:underline;color:#5b6169;cursor:pointer}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;text-align:center;margin-bottom:16px}
+.stats b{display:block;font:900 38px/1 "Big Shoulders Display",sans-serif}
+.stats span{font-size:13px;color:#5b6169}
+.bar{display:grid;grid-template-columns:24px minmax(0,1fr);gap:8px;align-items:center;margin:5px 0;font:800 17px "Big Shoulders Display",sans-serif}
+.bar i{display:block;background:#eee;border-radius:3px;padding:2px 8px;text-align:right;font-style:normal;min-width:28px}
+.bar i.me{background:var(--red);color:#fff}
+.arch{display:grid;grid-template-columns:repeat(auto-fill,minmax(54px,1fr));gap:6px}
+.arch a{display:grid;place-items:center;min-height:48px;border-radius:4px;background:#eee;color:var(--ink);text-decoration:none;font:900 20px "Big Shoulders Display",sans-serif}
+.arch a.won{background:var(--go);color:#fff}.arch a.lost{background:var(--ink);color:#fff}.arch a.cur{outline:3px solid var(--red);outline-offset:1px}
+.legend{font-size:14px;color:#5b6169;margin-top:12px}
+footer{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px) 32px;font-size:13px;color:var(--soft)}
+footer a{color:#fff}
+@media(prefers-reduced-motion:reduce){.frame img{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="mark">Daily Detail<i>.</i></div>
+    <span class="round" id="num"></span>
+    <nav>
+      <button class="nb" id="bArch" type="button">Archive</button>
+      <button class="nb" id="bStats" type="button">Stats</button>
+      <button class="nb" id="bHelp" type="button">How to play</button>
+    </nav>
+  </header>
+  <section aria-label="Photo">
+    <div class="frame" id="frame">
+      <div class="dev" id="dev">Developing today's photo…</div>
+      <img id="photo" alt="A close-up detail of today's mystery car">
+    </div>
+    <p class="credit" id="credit"></p>
+  </section>
+  <div class="lower">
+    <section class="left" aria-label="Your guess">
+      <div id="play">
+        <h1>ID the vehicle</h1>
+        <p class="lede">Five laps to name today's car.</p>
+        <form id="form" autocomplete="off">
+          <input id="q" type="text" role="combobox" aria-expanded="false" aria-controls="list" aria-autocomplete="list" placeholder="Make or model…" aria-label="Car make or model">
+          <select id="yr" aria-label="Year" disabled><option value="">Year</option></select>
+          <button class="go" id="go" type="submit" disabled>GO</button>
+          <ul id="list" role="listbox" aria-label="Matching cars"></ul>
+        </form>
+        <button class="skip" id="skip" type="button">Skip this lap</button>
+      </div>
+      <div id="result" hidden></div>
+    </section>
+    <section class="right" aria-label="Lap chart">
+      <div class="chart"><b>Lap chart</b><div class="count" id="count"></div></div>
+      <div id="sheet"></div>
+    </section>
+  </div>
+</div>
+<footer>Photos from <a href="https://commons.wikimedia.org/">Wikimedia Commons</a>, used under their free licences; each photographer is credited under the photo. A new car every day at local midnight.</footer>
+
+<dialog id="dHelp"><button class="x" type="button" data-close>Close</button><h2>How to play</h2>
+<ul>
+<li>Today's photo starts as a close-up of one detail of a car.</li>
+<li>You get five laps. Pick a car from the list, then the year you think it's from. Every miss, or skip, pulls the camera back for a wider look.</li>
+<li><b>Make</b> and <b>Country</b> turn green when they match.</li>
+<li><b>Year</b> turns green on the exact year and yellow within five years. The arrow points toward the real year.</li>
+<li>The right make and model wins, whatever year you pick.</li>
+<li>Play past cars from the Archive. Stats and streaks stay in this browser.</li>
+</ul></dialog>
+<dialog id="dStats"><button class="x" type="button" data-close>Close</button><h2>Your season</h2><div id="statsBody"></div></dialog>
+<dialog id="dArch"><button class="x" type="button" data-close>Close</button><h2>Archive</h2><div class="arch" id="archBody"></div><p class="legend">Green: solved. Black: missed. Grey: not played yet.</p></dialog>
+
+<script>
+{
+/*DATA*/
+const Z=[6,4,2.6,1.7,1.2],MAX=5,EPOCH=new Date(2026,11,1),NOW_Y=new Date().getFullYear();
+const COUNTRY={US:"USA",DE:"Germany",IT:"Italy",UK:"Britain",FR:"France",JP:"Japan",SE:"Sweden",KR:"Korea",CZ:"Czechia",RU:"Russia",IN:"India",AU:"Australia"};
+function norm(s){return s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/[^a-z0-9 ]+/g," ")}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function full(c){return c.model.startsWith(c.make)?c.model:c.make+" "+c.model}
+function midnight(d){return new Date(d.getFullYear(),d.getMonth(),d.getDate())}
+const byId=Object.fromEntries(CARS.map(c=>[c[0],{id:c[0],make:c[1],model:c[2],country:c[3],start:c[4],end:c[5]||NOW_Y,key:norm(c[1]+" "+c[2]+" "+c[6])}]));
+const $=s=>document.querySelector(s);
+const todayNum=Math.max(1,Math.round((midnight(new Date())-EPOCH)/864e5)+1);
+// Fixed shuffle so neighbouring days differ; the cycle repeats after every car has been used.
+const order=(()=>{let s=20261201;const r=()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};const a=PUZZLES.map((_,i)=>i);for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a})();
+const puzzleFor=n=>PUZZLES[order[(n-1)%order.length]];
+// "dd2-" keys: guesses now carry a year, so saves from the first version are left alone.
+const store={get(n){try{return JSON.parse(localStorage.getItem("dd2-"+n))||null}catch{return null}},set(n,v){try{localStorage.setItem("dd2-"+n,JSON.stringify(v))}catch{}}};
+
+let num=todayNum,P,S,ans,active=-1,matches=[],sel=null,typedYear=null;
+const photo=$("#photo"),q=$("#q"),list=$("#list"),yr=$("#yr"),go=$("#go");
+
+function load(n){
+  num=Math.min(Math.max(1,n),todayNum);P=puzzleFor(num);ans=byId[P.id];
+  S=store.get(num)||{g:[],done:false,won:false};
+  const d=new Date(EPOCH);d.setDate(d.getDate()+num-1);
+  $("#num").textContent="Round "+num+" · "+d.toLocaleDateString(undefined,{month:"short",day:"numeric"})+(num<todayNum?" (archive)":"");
+  for(const el of [$("#frame"),$("#credit")])el.style.setProperty("--ar",P.w/P.h);
+  photo.classList.remove("loaded");$("#dev").textContent="Developing the photo…";$("#dev").hidden=false;
+  photo.onload=()=>{photo.classList.add("loaded");$("#dev").hidden=true};
+  photo.onerror=()=>{$("#dev").textContent="The photo didn't load. Reload the page to try again."};
+  photo.style.transition="none";clearPick();render();photo.src=P.src;photo.offsetWidth;photo.style.transition="";
+}
+function lens(stage){
+  const z=stage>=MAX?1:Z[stage],w=1/z,cl=v=>Math.min(Math.max(v,w/2),1-w/2);
+  photo.style.transform=`scale(${z}) translate(${-(cl(P.fx)-w/2)*100}%,${-(cl(P.fy)-w/2)*100}%)`;
+}
+function clue(g){
+  const c=byId[g.c],win=g.c===ans.id||P.accept.includes(g.c),d=P.year-g.y,ad=Math.abs(d);
+  return {c,win,make:c.make===ans.make,country:c.country===ans.country,yr:ad===0?"hit":ad<=5?"near":"far",arrow:d>0?" ↑":d<0?" ↓":""};
+}
+function render(){
+  lens(S.done?MAX:S.g.length);
+  const used=S.g.length;
+  // Counter shows the lap you are on: 1/5 before the first guess, 5/5 on the last lap; a win stops on its lap.
+  $("#count").innerHTML=`${S.done?(S.won?used:MAX):used+1}<small>/5</small>`;
+  let h=`<div class="tr hd"><span>Lap</span><span>Guess</span><span class="mk">Make</span><span>Country</span><span>Year</span></div>`;
+  S.g.forEach((g,i)=>{
+    const n=`<span class="n">0${i+1}</span>`;
+    if(g==="skip"){h+=`<div class="tr wide">${n}<span class="no">Skipped</span></div>`;return}
+    const k=clue(g);
+    if(k.win){h+=`<div class="tr wide">${n}<span class="nm win">${g.y} ${esc(full(k.c))} · Winner</span></div>`;return}
+    h+=`<div class="tr">${n}<span class="nm">${g.y} ${esc(full(k.c))}</span>`+
+       `<span class="mk ${k.make?"hit":"no"}">${k.make?"✓ ":""}${esc(k.c.make)}</span>`+
+       `<span class="${k.country?"hit":"no"}">${k.country?"✓ ":""}${esc(COUNTRY[k.c.country])}</span>`+
+       `<span class="${k.yr}" title="${k.arrow===" ↑"?"The real car is newer":k.arrow?"The real car is older":"Exact year"}">${k.yr==="hit"?"✓ ":""}${g.y}${k.arrow}</span></div>`;
+  });
+  if(!S.done)for(let i=used;i<MAX;i++)h+=`<div class="tr wide${i>used?" blank":""}"><span class="n">0${i+1}</span><span${i>used?' class="no"':' style="font-weight:600"'}>${i===used?"Your guess":i===MAX-1?"Last lap":""}</span></div>`;
+  $("#sheet").innerHTML=h;
+  $("#play").hidden=S.done;$("#result").hidden=!S.done;
+  const cr=`Photo: ${esc(P.artist||"Unknown")} · ${esc(P.license)}`;
+  $("#credit").innerHTML=S.done?`${cr} · <a href="${esc(P.page)}">View on Wikimedia Commons</a>`:cr+" · Wikimedia Commons";
+  photo.alt=S.done?"Full photo: "+P.year+" "+full(ans):"A close-up detail of the mystery car";
+  if(S.done){$("#result").innerHTML=resultHTML();$("#share").onclick=share;$("#more").onclick=openArch}
+}
+function resultHTML(){
+  return `<div class="flag">${S.won?"Chequered flag":"Out of laps · the car was"}</div>
+  <h1>${esc(full(ans))}</h1>
+  <dl class="facts"><div><dt>Country</dt><dd>${esc(COUNTRY[ans.country])}</dd></div><div><dt>Year</dt><dd>${P.year}</dd></div><div><dt>Pictured</dt><dd>${esc(P.pictured)}</dd></div></dl>
+  <div class="acts"><button class="go" id="share" type="button">COPY RESULT</button><button class="ghost" id="more" type="button">ARCHIVE</button></div>
+  <p id="copied" aria-live="polite"></p><div id="fb"></div>
+  ${num===todayNum?`<p class="next">Next race in <b id="cd">--:--:--</b></p>`:""}`;
+}
+function shareText(){
+  const sq=S.g.map(g=>g==="skip"?"⬜":clue(g).win?"🟩":clue(g).make?"🟨":"🟥").join("");
+  return `Daily Detail #${num} ${S.won?S.g.length:"X"}/${MAX}\n${sq}`;
+}
+async function share(){
+  const t=shareText();
+  try{await navigator.clipboard.writeText(t);$("#copied").textContent="Copied"}
+  catch{$("#fb").innerHTML=`<textarea class="fb" rows="2" readonly>${esc(t)}</textarea>`;const ta=$("#fb textarea");ta.focus();ta.select();$("#copied").textContent="Select and copy"}
+}
+function submit(g){
+  if(S.done)return;
+  if(g!=="skip"&&S.g.some(x=>x!=="skip"&&x.c===g.c&&x.y===g.y))return;
+  S.g.push(g);const win=g!=="skip"&&clue(g).win;
+  if(win||S.g.length>=MAX){S.done=true;S.won=win}
+  store.set(num,S);clearPick();render();
+  if(!S.done)q.focus();
+}
+// Car search first, then a year picker limited to that car's production years.
+function clearPick(){sel=null;typedYear=null;q.value="";yr.innerHTML='<option value="">Year</option>';yr.disabled=true;closeList();updateGo()}
+function updateGo(){go.disabled=!(sel&&yr.value)}
+function pick(c){
+  sel=c;q.value=full(c);closeList();
+  let o='<option value="">Year</option>';for(let y=c.end;y>=c.start;y--)o+=`<option>${y}</option>`;
+  yr.innerHTML=o;yr.disabled=false;
+  if(typedYear&&typedYear>=c.start&&typedYear<=c.end)yr.value=String(typedYear);
+  updateGo();(yr.value?go:yr).focus();
+}
+function search(){
+  sel=null;yr.disabled=true;yr.value="";updateGo();
+  let terms=norm(q.value).trim().split(/\s+/).filter(Boolean);typedYear=null;
+  terms=terms.filter(t=>/^(19|20)\d\d$/.test(t)?(typedYear=+t,false):true);
+  if(!terms.length){matches=[];return drawList()}
+  matches=Object.values(byId).filter(c=>terms.every(t=>c.key.split(" ").some(w=>w.startsWith(t))))
+    .sort((a,b)=>(norm(full(b)).startsWith(terms[0])-norm(full(a)).startsWith(terms[0]))||full(a).localeCompare(full(b))).slice(0,8);
+  active=matches.length?0:-1;drawList();
+}
+function drawList(){
+  list.innerHTML=matches.map((c,i)=>`<li role="option" id="o${i}" data-i="${i}" aria-selected="${i===active}">${esc(full(c))}<span>${c.start}–${c.end>=NOW_Y?"now":c.end}</span></li>`).join("");
+  q.setAttribute("aria-expanded",matches.length>0);
+  if(active>=0){q.setAttribute("aria-activedescendant","o"+active);$("#o"+active).scrollIntoView({block:"nearest"})}else q.removeAttribute("aria-activedescendant");
+}
+function closeList(){matches=[];active=-1;drawList()}
+q.addEventListener("input",search);
+q.addEventListener("keydown",e=>{
+  if(e.key==="ArrowDown"&&matches.length){e.preventDefault();active=(active+1)%matches.length;drawList()}
+  else if(e.key==="ArrowUp"&&matches.length){e.preventDefault();active=(active-1+matches.length)%matches.length;drawList()}
+  else if(e.key==="Escape")closeList();
+});
+q.addEventListener("blur",()=>setTimeout(()=>{if(document.activeElement!==q)closeList()},150));
+list.addEventListener("mousedown",e=>e.preventDefault());
+list.addEventListener("click",e=>{const li=e.target.closest("li");if(li)pick(matches[+li.dataset.i])});
+yr.addEventListener("change",()=>{updateGo();if(yr.value)go.focus()});
+$("#form").addEventListener("submit",e=>{
+  e.preventDefault();
+  if(!sel){if(active>=0)pick(matches[active]);else if(q.value.trim()){search();if(matches.length)pick(matches[0])}return}
+  if(!yr.value){yr.focus();return}
+  submit({c:sel.id,y:+yr.value});
+});
+$("#skip").addEventListener("click",()=>submit("skip"));
+
+function openStats(){
+  let played=0,won=0,dist=[0,0,0,0,0],best=0,run=0;
+  for(let n=1;n<=todayNum;n++){const s=store.get(n);if(s&&s.done){played++;if(s.won){won++;dist[s.g.length-1]++;run++;best=Math.max(best,run)}else run=0}else if(n<todayNum)run=0}
+  const top=Math.max(1,...dist),cur=S.done&&S.won?S.g.length:0;
+  $("#statsBody").innerHTML=`<div class="stats"><div><b>${played}</b><span>Played</span></div><div><b>${played?Math.round(won/played*100):0}%</b><span>Solved</span></div><div><b>${run}</b><span>Streak</span></div><div><b>${best}</b><span>Best streak</span></div></div>
+  <p style="margin:0 0 6px;font-size:14px;color:#5b6169">Solved on lap</p>${dist.map((v,i)=>`<div class="bar"><span>${i+1}</span><i class="${cur===i+1?"me":""}" style="width:${Math.max(8,v/top*100)}%">${v}</i></div>`).join("")}`;
+  $("#dStats").showModal();
+}
+function openArch(){
+  let h="";for(let n=todayNum;n>=1;n--){const s=store.get(n);h+=`<a href="#puzzle-${n}" class="${s&&s.done?(s.won?"won":"lost"):""} ${n===num?"cur":""}" aria-label="Round ${n}">${n}</a>`}
+  $("#archBody").innerHTML=h;$("#dArch").showModal();
+}
+$("#bHelp").onclick=()=>$("#dHelp").showModal();$("#bStats").onclick=openStats;$("#bArch").onclick=openArch;
+document.querySelectorAll("[data-close]").forEach(b=>b.onclick=()=>b.closest("dialog").close());
+document.querySelectorAll("dialog").forEach(d=>d.addEventListener("click",e=>{if(e.target===d)d.close()}));
+$("#archBody").addEventListener("click",e=>{if(e.target.closest("a"))$("#dArch").close()});
+const route=()=>{const m=/^#puzzle-(\d+)$/.exec(location.hash);load(m?+m[1]:todayNum)};
+addEventListener("hashchange",route);
+setInterval(()=>{const el=$("#cd");if(!el)return;const now=new Date(),t=new Date(now.getFullYear(),now.getMonth(),now.getDate()+1)-now;if(t<=1000)return location.reload();const s=Math.floor(t/1000);el.textContent=[s/3600,s%3600/60,s%60].map(v=>String(Math.floor(v)).padStart(2,"0")).join(":")},1000);
+route();
+let seen=false;try{seen=localStorage.getItem("dd2-seen")}catch{}
+if(!seen){$("#dHelp").showModal();try{localStorage.setItem("dd2-seen","1")}catch{}}
+}
+</script>
+</body>
+</html>

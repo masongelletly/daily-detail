@@ -1,0 +1,416 @@
+{
+ "porsche-911": {
+  "article": "Porsche 911",
+  "file": "Porsche_911_No_1000000,_70_Years_Porsche_Sports_Car,_Berlin_(1X7A3888).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Porsche_911_No_1000000,_70_Years_Porsche_Sports_Car,_Berlin_(1X7A3888).jpg",
+  "artist": "Matti Blume",
+  "license": "CC BY-SA 4.0",
+  "w": 2400,
+  "h": 1600
+ },
+ "vw-beetle": {
+  "article": "Volkswagen Beetle",
+  "file": "VW_Käfer_Baujahr_1966.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:VW_K%C3%A4fer_Baujahr_1966.jpg",
+  "artist": "Vwexport1300",
+  "license": "CC BY-SA 3.0",
+  "w": 2400,
+  "h": 1600
+ },
+ "citroen-2cv": {
+  "article": "Citroën 2CV",
+  "file": "Citroen_2CV_1X7A7979.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Citroen_2CV_1X7A7979.jpg",
+  "artist": "Alexander Migl",
+  "license": "CC BY-SA 4.0",
+  "w": 2400,
+  "h": 1698
+ },
+ "ford-mustang": {
+  "article": "Ford Mustang",
+  "file": "Ford_Mustang_VII_GT_Rutesheimer_Autoschau_2025_DSC_9234.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ford_Mustang_VII_GT_Rutesheimer_Autoschau_2025_DSC_9234.jpg",
+  "artist": "Alexander Migl",
+  "license": "CC BY-SA 4.0",
+  "w": 2400,
+  "h": 1263
+ },
+ "mini": {
+  "article": "Mini",
+  "file": "Morris_Mini-Minor_1959_(621_AOK).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Morris_Mini-Minor_1959_(621_AOK).jpg",
+  "artist": "DeFacto",
+  "license": "CC BY-SA 2.5",
+  "w": 2400,
+  "h": 1502
+ },
+ "jeep-wrangler": {
+  "article": "Jeep Wrangler",
+  "file": "2018_Jeep_Wrangler_Sahara_Unlimited_Multijet_2.1_Front.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2018_Jeep_Wrangler_Sahara_Unlimited_Multijet_2.1_Front.jpg",
+  "artist": "Vauxford",
+  "license": "CC BY-SA 4.0",
+  "w": 2400,
+  "h": 1318
+ },
+ "delorean": {
+  "article": "DMC DeLorean",
+  "file": "Delorean_DMC-12_side.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Delorean_DMC-12_side.jpg",
+  "artist": "Kevin Abato, www.grenexmedia.com",
+  "license": "CC BY-SA 3.0",
+  "w": 2400,
+  "h": 1713
+ },
+ "ferrari-f40": {
+  "article": "Ferrari F40",
+  "file": "F40_Ferrari_20090509.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:F40_Ferrari_20090509.jpg",
+  "artist": "Will ainsworth",
+  "license": "CC BY-SA 3.0",
+  "w": 2400,
+  "h": 1383
+ },
+ "countach": {
+  "article": "Lamborghini Countach",
+  "file": "Lamborghini_Countach_-_Flickr_-_exfordy_(2)_(cropped-2).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lamborghini_Countach_-_Flickr_-_exfordy_(2)_(cropped-2).jpg",
+  "artist": "Brian Snelson from Hockley, Essex, England",
+  "license": "CC BY 2.0",
+  "w": 2400,
+  "h": 1483
+ },
+ "mx5": {
+  "article": "Mazda MX-5",
+  "file": "Mazda_Roadster_(MX-5)_by_Negawa_Bridge_(cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mazda_Roadster_(MX-5)_by_Negawa_Bridge_(cropped).jpg",
+  "artist": "根川大橋 (Negawa Ohashi)",
+  "license": "CC BY-SA 4.0",
+  "w": 2400,
+  "h": 1423
+ },
+ "g-class": {
+  "article": "Mercedes-Benz G-Class",
+  "file": "Mercedes-Benz_W463_G_350_BlueTEC_01_(cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W463_G_350_BlueTEC_01_(cropped).jpg",
+  "artist": "Julian Herzog (Website)",
+  "license": "CC BY 4.0",
+  "w": 2400,
+  "h": 1483
+ },
+ "defender": {
+  "article": "Land Rover Defender",
+  "file": "2015_Land_Rover_Defender_(L316_MY15)_90_3-door_wagon_(2015-10-24)_01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2015_Land_Rover_Defender_(L316_MY15)_90_3-door_wagon_(2015-10-24)_01.jpg",
+  "artist": "OSX",
+  "license": "Public domain",
+  "w": 2400,
+  "h": 1604
+ },
+ "fiat-500": {
+  "article": "Fiat 500",
+  "file": "1970_Fiat_500_L_--_2011_DC_1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1970_Fiat_500_L_--_2011_DC_1.jpg",
+  "artist": "IFCAR",
+  "license": "Public domain",
+  "w": 2400,
+  "h": 2043
+ },
+ "vw-bus": {
+  "article": "Volkswagen Type 2",
+  "file": "0385_Porsche_Diesel_Bus_blau.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:0385_Porsche_Diesel_Bus_blau.jpg",
+  "artist": "Raizy",
+  "license": "CC BY-SA 3.0",
+  "w": 2400,
+  "h": 1803
+ },
+ "e-type": {
+  "article": "Jaguar E-Type",
+  "file": "Jaguar_E-Type_Series_1_3.8_Litre_1961.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jaguar_E-Type_Series_1_3.8_Litre_1961.jpg",
+  "artist": "DeFacto",
+  "license": "CC BY-SA 4.0",
+  "w": 2400,
+  "h": 1269
+ },
+ "model-t": {
+  "article": "Ford Model T",
+  "file": "1925_Ford_Model_T_touring.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1925_Ford_Model_T_touring.jpg",
+  "artist": "ModelTMitch",
+  "license": "Public domain",
+  "w": 2400,
+  "h": 1800
+ },
+ "corvette": {
+  "article": "Chevrolet Corvette",
+  "file": "2021_Chevrolet_Corvette_C8.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2021_Chevrolet_Corvette_C8.jpg",
+  "artist": "Calreyn88",
+  "license": "CC BY-SA 4.0",
+  "w": 2400,
+  "h": 1199
+ },
+ "gtr": {
+  "article": "Nissan GT-R",
+  "file": "2009-2010_Nissan_GT-R_(R35)_coupe_01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2009-2010_Nissan_GT-R_(R35)_coupe_01.jpg",
+  "artist": "OSX",
+  "license": "Public domain",
+  "w": 2400,
+  "h": 1005
+ },
+ "nsx": {
+  "article": "Honda NSX",
+  "file": "AcuraNSX-05-cropped.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:AcuraNSX-05-cropped.jpg",
+  "artist": "Travis Rigel Lukas Hornung",
+  "license": "CC BY 2.0",
+  "w": 2400,
+  "h": 1800
+ },
+ "cobra": {
+  "article": "AC Cobra",
+  "file": "Shelby_AC_427_Cobra_vl_blue.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Shelby_AC_427_Cobra_vl_blue.jpg",
+  "artist": "Stahlkocher",
+  "license": "CC BY-SA 3.0",
+  "w": 2400,
+  "h": 1281
+ },
+ "stratos": {
+  "article": "Lancia Stratos",
+  "file": "1974_Lancia_Stratos_Stradale_at_Greenwich_2021,_front_left.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1974_Lancia_Stratos_Stradale_at_Greenwich_2021,_front_left.jpg",
+  "artist": "Mr.choppers",
+  "license": "CC BY-SA 3.0",
+  "w": 2400,
+  "h": 1471
+ },
+ "volvo-240": {
+  "article": "Volvo 200 Series",
+  "file": "1988-1991_Volvo_240_GL_station_wagon_(2011-06-15)_01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1988-1991_Volvo_240_GL_station_wagon_(2011-06-15)_01.jpg",
+  "artist": "OSX",
+  "license": "Public domain",
+  "w": 2400,
+  "h": 1129
+ },
+ "audi-tt": {
+  "article": "Audi TT",
+  "file": "2019_Audi_TT_Sport_40_TFSi_S-A_2.0_Front.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2019_Audi_TT_Sport_40_TFSi_S-A_2.0_Front.jpg",
+  "artist": "Vauxford",
+  "license": "CC BY-SA 4.0",
+  "w": 2400,
+  "h": 1206
+ },
+ "smart": {
+  "article": "Smart Fortwo",
+  "file": "2016_Smart_Fortwo_Passion_Automatic_1.0_Front.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2016_Smart_Fortwo_Passion_Automatic_1.0_Front.jpg",
+  "artist": "Vauxford",
+  "license": "CC BY-SA 4.0",
+  "w": 2400,
+  "h": 1714
+ },
+ "hummer-h1": {
+  "article": "Hummer H1",
+  "file": "94-00_AM_General_Hummer_soft_top.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:94-00_AM_General_Hummer_soft_top.jpg",
+  "artist": "MercurySable99",
+  "license": "CC BY-SA 4.0",
+  "w": 2400,
+  "h": 1764
+ },
+ "cybertruck": {
+  "article": "Tesla Cybertruck",
+  "file": "2024_Tesla_Cybertruck_Foundation_Series,_front_left_(Greenwich).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2024_Tesla_Cybertruck_Foundation_Series,_front_left_(Greenwich).jpg",
+  "artist": "Mr.choppers",
+  "license": "CC BY-SA 3.0",
+  "w": 2400,
+  "h": 1423
+ },
+ "veyron": {
+  "article": "Bugatti Veyron",
+  "file": "Bugatti_Veyron_16.4_–_Frontansicht_(1),_5._April_2012,_Düsseldorf.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bugatti_Veyron_16.4_%E2%80%93_Frontansicht_(1),_5._April_2012,_D%C3%BCsseldorf.jpg",
+  "artist": "M 93",
+  "license": "CC BY-SA 3.0 de",
+  "w": 2400,
+  "h": 1535
+ },
+ "lancer-evo": {
+  "article": "Mitsubishi Lancer Evolution",
+  "file": "2017-04-02_Mitsubishi_Lancer_Evolution_X_MR_SST_14_(2).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2017-04-02_Mitsubishi_Lancer_Evolution_X_MR_SST_14_(2).jpg",
+  "artist": "Klaus Nahr",
+  "license": "CC BY-SA 2.0",
+  "w": 2400,
+  "h": 1394
+ },
+ "ford-gt": {
+  "article": "Ford GT",
+  "file": "Ford_GT_2018_and_Ford_GT_1968_at_Legendy_2019_in_Prague_(cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ford_GT_2018_and_Ford_GT_1968_at_Legendy_2019_in_Prague_(cropped).jpg",
+  "artist": "Jiří Sedláček",
+  "license": "CC BY-SA 4.0",
+  "w": 2400,
+  "h": 1510
+ },
+ "peugeot-205": {
+  "article": "Peugeot 205",
+  "file": "Peugeot_205_front_20080121.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Peugeot_205_front_20080121.jpg",
+  "artist": "Rudolf Stricker",
+  "license": "CC BY-SA 3.0",
+  "w": 2400,
+  "h": 1475
+ },
+ "renault-5": {
+  "article": "Renault 5",
+  "file": "1990_Renault_5_1.4_Auto_(9743019740).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1990_Renault_5_1.4_Auto_(9743019740).jpg",
+  "artist": "Charlie from United Kingdom",
+  "license": "CC BY 2.0",
+  "w": 2400,
+  "h": 1600
+ },
+ "saab-900": {
+  "article": "Saab 900",
+  "file": "1993_Saab_900_SE_Turbo_2.0_Front.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1993_Saab_900_SE_Turbo_2.0_Front.jpg",
+  "artist": "Vauxford",
+  "license": "CC BY-SA 4.0",
+  "w": 2400,
+  "h": 1083
+ },
+ "mclaren-f1": {
+  "article": "McLaren F1",
+  "file": "1996_McLaren_F1_Chassis_No_63_6.1_Front.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1996_McLaren_F1_Chassis_No_63_6.1_Front.jpg",
+  "artist": "Chelsea Jay",
+  "license": "CC BY-SA 4.0",
+  "w": 2400,
+  "h": 1304
+ },
+ "prius": {
+  "article": "Toyota Prius",
+  "file": "Toyota_Prius_2.0_HEV_Limited_(V)_–_f_18112022.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Toyota_Prius_2.0_HEV_Limited_(V)_%E2%80%93_f_18112022.jpg",
+  "artist": "© M 93",
+  "license": "CC BY-SA 3.0 de",
+  "w": 2400,
+  "h": 1283
+ },
+ "golf": {
+  "article": "Volkswagen Golf",
+  "file": "2020_Volkswagen_Golf_Style_1.5_Front.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2020_Volkswagen_Golf_Style_1.5_Front.jpg",
+  "artist": "Vauxford",
+  "license": "CC BY-SA 4.0",
+  "w": 2400,
+  "h": 1224
+ },
+ "challenger": {
+  "article": "Dodge Challenger",
+  "file": "Dodge_Challenger_SRT8_(2015)_Hirschaid-20220709-RM-120221_(cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dodge_Challenger_SRT8_(2015)_Hirschaid-20220709-RM-120221_(cropped).jpg",
+  "artist": "Ermell",
+  "license": "CC BY-SA 4.0",
+  "w": 2400,
+  "h": 1483
+ },
+ "impreza": {
+  "article": "Subaru Impreza",
+  "file": "2024_Subaru_Impreza_Base,_front_right,_03-02-2024.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2024_Subaru_Impreza_Base,_front_right,_03-02-2024.jpg",
+  "artist": "MercurySable99",
+  "license": "CC BY-SA 4.0",
+  "w": 2400,
+  "h": 1345
+ },
+ "model-s": {
+  "article": "Tesla Model S",
+  "file": "Tesla_Model_S_(Facelift_ab_04-2016)_(cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tesla_Model_S_(Facelift_ab_04-2016)_(cropped).jpg",
+  "artist": "Peteratkins",
+  "license": "CC BY-SA 4.0",
+  "w": 2400,
+  "h": 1189
+ },
+ "bmw-m3": {
+  "article": "BMW M3",
+  "file": "BMW_M3_Competition_(G80)_IMG_4041.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:BMW_M3_Competition_(G80)_IMG_4041.jpg",
+  "artist": "Alexander Migl",
+  "license": "CC BY-SA 4.0",
+  "w": 2400,
+  "h": 1336
+ },
+ "miura": {
+  "article": "Lamborghini Miura",
+  "file": "1971_Lamborghini_Miura_P400_SV.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1971_Lamborghini_Miura_P400_SV.jpg",
+  "artist": "Chelsea Jay",
+  "license": "CC BY-SA 4.0",
+  "w": 2400,
+  "h": 1170
+ },
+ "ae86": {
+  "article": "Toyota AE86",
+  "file": "1983_Toyota_Corolla_Levin.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1983_Toyota_Corolla_Levin.jpg",
+  "artist": "TTTNIS",
+  "license": "Public domain",
+  "w": 2400,
+  "h": 1223
+ },
+ "ferrari-testarossa": {
+  "article": "Ferrari Testarossa",
+  "file": "Ferrari_Testarossa_IMG_3043.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ferrari_Testarossa_IMG_3043.jpg",
+  "artist": "Alexander Migl",
+  "license": "CC BY-SA 4.0",
+  "w": 2400,
+  "h": 1310
+ },
+ "alpine-a110": {
+  "article": "Alpine A110",
+  "file": "Renault_Alpine_A_110_(Sp).JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Renault_Alpine_A_110_(Sp).JPG",
+  "artist": "Lothar Spurzem",
+  "license": "CC BY-SA 2.0 de",
+  "w": 2400,
+  "h": 1590
+ },
+ "rr-phantom": {
+  "article": "Rolls-Royce Phantom",
+  "file": "2019_Rolls-Royce_Phantom_V12_Automatic_6.75.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2019_Rolls-Royce_Phantom_V12_Automatic_6.75.jpg",
+  "artist": "Vauxford",
+  "license": "CC BY-SA 4.0",
+  "w": 2400,
+  "h": 1369
+ },
+ "range-rover": {
+  "article": "Range Rover",
+  "file": "2022_Land_Rover_Range_Rover_SE_P440e_AWD_Automatic_3.0_Front.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2022_Land_Rover_Range_Rover_SE_P440e_AWD_Automatic_3.0_Front.jpg",
+  "artist": "Vauxford",
+  "license": "CC BY-SA 4.0",
+  "w": 2400,
+  "h": 1353
+ },
+ "bmw-isetta": {
+  "article": "BMW Isetta",
+  "file": "BMW_Isetta_-_Flickr_-_mick_-_Lumix.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:BMW_Isetta_-_Flickr_-_mick_-_Lumix.jpg",
+  "artist": "Mick from Northamptonshire, England",
+  "license": "CC BY 2.0",
+  "w": 2400,
+  "h": 2010
+ }
+}

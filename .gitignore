@@ -1,0 +1,16 @@
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Full-size originals: re-download with fetch.py
+src/
+
+# Contact sheets / crop previews: regenerate with sheets.py and crops.py
+sheets/
+
+# Test deps
+node_modules/
+package-lock.json
+
+.DS_Store

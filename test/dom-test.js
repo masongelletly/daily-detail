@@ -1,0 +1,24 @@
+const {JSDOM}=require("jsdom");const fs=require("fs");
+const dom=new JSDOM(fs.readFileSync(process.argv[2],"utf8"),{runScripts:"dangerously",pretendToBeVisual:true,url:"https://x.test/",beforeParse(w){w.HTMLDialogElement.prototype.showModal=function(){this.open=true};w.HTMLDialogElement.prototype.close=function(){this.open=false};w.Element.prototype.scrollIntoView=()=>{};}});
+const w=dom.window,d=w.document,$=s=>d.querySelector(s),errs=[];w.addEventListener("error",e=>errs.push(e.message));
+const type=v=>{$("#q").value=v;$("#q").dispatchEvent(new w.Event("input"))};
+const submit=()=>$("#form").dispatchEvent(new w.Event("submit",{cancelable:true}));
+const rows=()=>[...d.querySelectorAll("#sheet .tr")].slice(1).map(r=>[...r.children].map(c=>(c.className?c.className+":":"")+c.textContent).join(" | "));
+setTimeout(()=>{
+  const P=w.__t.puzzleFor(w.__t.todayNum);console.log("today:",$("#num").textContent,"| answer:",P.id,P.year,"| count:",$("#count").textContent,"| GO disabled:",$("#go").disabled);
+  type("2019 supra");console.log("list:",[...d.querySelectorAll("#list li")].map(l=>l.textContent).join(" / "));
+  submit();console.log("picked:",$("#q").value,"| year:",$("#yr").value,"| options:",$("#yr").options.length-1,"| GO disabled:",$("#go").disabled);
+  submit();console.log("after guess 1:",$("#count").textContent,"\n ",rows().join("\n  "));
+  type("s2000");submit();console.log("year preset (none typed):",JSON.stringify($("#yr").value),"| go disabled:",$("#go").disabled);
+  $("#yr").value="2009";$("#yr").dispatchEvent(new w.Event("change"));submit();
+  $("#skip").click();
+  console.log("after 3:",$("#count").textContent,"\n ",rows().join("\n  "));
+  type("mazda mx");submit();$("#yr").value="2015";$("#yr").dispatchEvent(new w.Event("change"));submit();
+  console.log("result:",$("#result").textContent.replace(/\s+/g," ").trim().slice(0,150));
+  console.log("count:",$("#count").textContent,"| rows:\n ",rows().join("\n  "));
+  console.log("play hidden:",$("#play").hidden,"| credit:",$("#credit").textContent);
+  console.log("saved:",JSON.stringify(w.__t.S.g));
+  w.location.hash="#puzzle-1";
+  setTimeout(()=>{console.log("puzzle 1:",$("#num").textContent,"| answer",w.__t.puzzleFor(1).id,"| form visible:",!$("#play").hidden,"| yr disabled:",$("#yr").disabled);
+    console.log("errors:",errs.length?errs:"none");process.exit(0)},50);
+},300);
