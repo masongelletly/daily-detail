@@ -154,7 +154,7 @@ footer a{color:#fff}
 {
 /*DATA*/
 const Z=[6,4,2.6,1.7,1.2],MAX=5,EPOCH=new Date(2026,11,1),NOW_Y=new Date().getFullYear();
-const COUNTRY={US:"USA",DE:"Germany",IT:"Italy",UK:"Britain",FR:"France",JP:"Japan",SE:"Sweden",KR:"Korea",CZ:"Czechia",RU:"Russia",IN:"India",AU:"Australia"};
+const COUNTRY={US:"USA",DE:"Germany",IT:"Italy",UK:"Britain",FR:"France",JP:"Japan",SE:"Sweden",KR:"Korea",CZ:"Czechia",RU:"Russia",IN:"India",AU:"Australia",AT:"Austria",ES:"Spain",RO:"Romania",RS:"Serbia"};
 function norm(s){return s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/[^a-z0-9 ]+/g," ")}
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 function full(c){return c.model.startsWith(c.make)?c.model:c.make+" "+c.model}
@@ -162,9 +162,8 @@ function midnight(d){return new Date(d.getFullYear(),d.getMonth(),d.getDate())}
 const byId=Object.fromEntries(CARS.map(c=>[c[0],{id:c[0],make:c[1],model:c[2],country:c[3],start:c[4],end:c[5]||NOW_Y,key:norm(c[1]+" "+c[2]+" "+c[6])}]));
 const $=s=>document.querySelector(s);
 const todayNum=Math.max(1,Math.round((midnight(new Date())-EPOCH)/864e5)+1);
-// Fixed shuffle so neighbouring days differ; the cycle repeats after every car has been used.
-const order=(()=>{let s=20261201;const r=()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};const a=PUZZLES.map((_,i)=>i);for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a})();
-const puzzleFor=n=>PUZZLES[order[(n-1)%order.length]];
+// PUZZLES arrive in play order (build.py keeps published rounds fixed and spaces repeats); the cycle restarts after the last one.
+const puzzleFor=n=>PUZZLES[(n-1)%PUZZLES.length];
 // "dd2-" keys: guesses now carry a year, so saves from the first version are left alone.
 const store={get(n){try{return JSON.parse(localStorage.getItem("dd2-"+n))||null}catch{return null}},set(n,v){try{localStorage.setItem("dd2-"+n,JSON.stringify(v))}catch{}}};
 
@@ -172,7 +171,7 @@ let num=todayNum,P,S,ans,active=-1,matches=[],sel=null,typedYear=null;
 const photo=$("#photo"),q=$("#q"),list=$("#list"),yr=$("#yr"),go=$("#go");
 
 function load(n){
-  num=Math.min(Math.max(1,n),todayNum);P=puzzleFor(num);ans=byId[P.id];
+  num=Math.min(Math.max(1,n),todayNum);P=puzzleFor(num);ans=byId[P.car];
   S=store.get(num)||{g:[],done:false,won:false};
   const d=new Date(EPOCH);d.setDate(d.getDate()+num-1);
   $("#num").textContent="Round "+num+" · "+d.toLocaleDateString(undefined,{month:"short",day:"numeric"})+(num<todayNum?" (archive)":"");

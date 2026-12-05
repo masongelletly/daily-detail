@@ -1,0 +1,15 @@
+# Reviewed variant puzzles beyond the first 500 (lowest plan priority). Move lines into variants_focus.txt to ship them.
+austin-healey-3000-1960 .32 .60
+austin-healey-sprite-1960 .30 .50
+austin-fx4-1967 .87 .60
+morris-minor-1949 .63 .55
+morgan-plus-4-1995 .62 .50
+norton-commando-1970 0.55 0.65
+citroen-cx-1976 .20 .62
+peugeot-504-1969 .20 .57
+peugeot-404-1974 .20 .50
+peugeot-206-1998 .60 .60
+renault-dauphine-1956 .45 .65
+toyota-mr2-2000 .58 .63
+toyota-4runner-1988 .27 .55
+toyota-rav4-1998 .35 .55

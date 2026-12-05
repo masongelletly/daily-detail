@@ -1,4 +1,4 @@
-import json, hashlib, shutil, os
+import json, hashlib, shutil, os, random
 
 credits = json.load(open("credits.json"))
 os.makedirs("site/p", exist_ok=True)
@@ -66,7 +66,7 @@ END = {"vw-beetle":2003,"citroen-2cv":1990,"mini":2000,"delorean":1983,"ferrari-
  "miura":1973,"ae86":1987,"ferrari-testarossa":1991,"bmw-isetta":1962}
 
 # Decoys: guessable cars that are never the answer (make, model, country, first year, last year or blank, aliases)
-DECOYS = """Ford|F-150|US|1948||f series pickup truck
+DECOYS = """Ford|F-Series|US|1948||f150 f 150 f100 f 100 pickup truck|ford-f-150
 Ford|Bronco|US|1966||
 Ford|Focus|US|1998|2025|
 Ford|Fiesta|US|1976|2023|
@@ -176,33 +176,97 @@ Lada|Riva|RU|1980|2012|2107 zhiguli
 Tata|Nano|IN|2008|2018|
 Holden|Commodore|AU|1978|2020|"""
 
-cars = []
-puzzles = []
-for cid, (make, model, country, year, fx, fy, pictured, aliases, accept) in ANSWERS.items():
-    assert year <= ACTUAL[cid] <= END.get(cid, 2026), cid
-    cars.append([cid, make, model, country, year, END.get(cid, 0), aliases])
-    c = credits[cid]
-    h = hashlib.sha1(("dd-" + cid).encode()).hexdigest()[:12]
-    shutil.copyfile(f"img/{cid}.jpg", f"site/p/{h}.jpg")
-    from PIL import Image
-    w, hgt = Image.open(f"img/{cid}.jpg").size
-    puzzles.append({"id": cid, "src": f"p/{h}.jpg", "w": w, "h": hgt, "fx": fx, "fy": fy,
-                    "year": ACTUAL[cid], "pictured": pictured, "accept": accept, "artist": c["artist"],
-                    "license": c["license"], "page": c["page"]})
-for line in DECOYS.strip().splitlines():
-    make, model, country, year, end, aliases = line.split("|")
-    cid = (make + "-" + model).lower().replace(" ", "-")
-    cars.append([cid, make, model, country, int(year), int(end or 0), aliases])
-# BMW 3 Series id used by the M3's accept list
-for c in cars:
-    if c[1] == "BMW" and c[2] == "3 Series": c[0] = "bmw-3"
-    if c[1] == "Toyota" and c[2] == "Corolla": c[0] = "corolla"
-ids = [c[0] for c in cars]
-assert len(ids) == len(set(ids)), "duplicate ids"
-for p in puzzles:
-    for a in p["accept"]: assert a in ids, a
 
-data = "const CARS=" + json.dumps(cars, ensure_ascii=False) + ";\nconst PUZZLES=" + json.dumps(puzzles, ensure_ascii=False) + ";"
-page = open("index.src.html").read().replace("/*DATA*/", data)
-open("site/index.html", "w").write(page)
-print(len(cars), "cars,", len(puzzles), "puzzles")
+COUNTRIES = {"US", "DE", "IT", "UK", "FR", "JP", "SE", "KR", "CZ", "RU", "IN", "AU", "AT", "ES", "RO", "RS"}
+FIXED_IDS = {("BMW", "3 Series"): "bmw-3", ("Toyota", "Corolla"): "corolla"}
+
+def nameplate_lines():
+    extra = open("nameplates.txt", encoding="utf-8").read().splitlines()
+    return DECOYS.strip().splitlines() + [l for l in extra if l.strip() and not l.startswith("#")]
+
+def catalog():
+    """Every guessable nameplate: [id, make, model, country, first year, last year or 0, aliases]."""
+    cars = [[cid, a[0], a[1], a[2], a[3], END.get(cid, 0), a[7]] for cid, a in ANSWERS.items()]
+    for line in nameplate_lines():
+        make, model, country, year, end, aliases, *rest = line.split("|")
+        cid = rest[0] if rest else FIXED_IDS.get((make, model), (make + "-" + model).lower().replace(" ", "-"))
+        cars.append([cid, make, model, country, int(year), int(end or 0), aliases])
+    ids = [c[0] for c in cars]
+    assert len(ids) == len(set(ids)), "duplicate ids: " + str({i for i in ids if ids.count(i) > 1})
+    for c in cars: assert c[3] in COUNTRIES, c
+    return cars
+
+def variants():
+    """Reviewed extra puzzles: photos fetched by fetch_variants.py, focus points from variants_focus.txt."""
+    if not os.path.exists("variants_focus.txt"): return []
+    meta = json.load(open("variants_credits.json", encoding="utf-8"))
+    out = []
+    for line in open("variants_focus.txt", encoding="utf-8"):
+        line = line.split("#")[0].strip()
+        if not line: continue
+        pid, fx, fy, *cap = line.split(None, 3)
+        m = meta[pid]
+        out.append({"id": pid, "car": m["car"], "year": m["year"], "fx": float(fx), "fy": float(fy),
+                    "pictured": cap[0] if cap else m["pictured"], "img": f"img/v/{pid}.jpg", "credit": m})
+    return out
+
+# Play order. Rounds already published keep their puzzle (saved games refer to round numbers);
+# everything after is re-planned so the same nameplate never comes back within SPACING days.
+SPACING, MAKE_SPACING = 30, 3
+def schedule(puzzles, today_round):
+    cars = {p["id"]: p["car"] for p in puzzles}
+    make = {c[0]: c[1] for c in catalog()}
+    old = json.load(open("schedule.json")) if os.path.exists("schedule.json") else []
+    keep = [pid for pid in old[:today_round + 1] if pid in cars]
+    rest = sorted(set(cars) - set(keep))
+    rnd = random.Random(20261201); rnd.shuffle(rest)
+    order = list(keep)
+    while rest:
+        def ok(pid, sp, msp):
+            recent = order[-sp:] if sp else []
+            if cars[pid] in {cars[r] for r in recent}: return False
+            return make[cars[pid]] not in {make[cars[r]] for r in (order[-msp:] if msp else [])}
+        for sp, msp in ((SPACING, MAKE_SPACING), (SPACING, 1), (SPACING // 2, 0), (5, 0), (0, 0)):
+            pick = next((p for p in rest if ok(p, sp, msp)), None)
+            if pick: break
+        order.append(pick); rest.remove(pick)
+    return order
+
+if __name__ == "__main__":
+    import datetime
+    from PIL import Image
+    cars = catalog()
+    ids = {c[0] for c in cars}
+    puzzles = {}
+    for cid, (make, model, country, year, fx, fy, pictured, aliases, accept) in ANSWERS.items():
+        assert year <= ACTUAL[cid] <= END.get(cid, 2026), cid
+        c = credits[cid]
+        puzzles[cid] = {"id": cid, "car": cid, "img": f"img/{cid}.jpg", "fx": fx, "fy": fy, "year": ACTUAL[cid],
+                        "pictured": pictured, "accept": accept, "artist": c["artist"], "license": c["license"], "page": c["page"]}
+    byid = {c[0]: c for c in cars}
+    for v in variants():
+        car = byid[v["car"]]
+        assert car[4] <= v["year"] <= (car[5] or 2026), (v["id"], v["year"], car)
+        c = v["credit"]
+        puzzles[v["id"]] = {"id": v["id"], "car": v["car"], "img": v["img"], "fx": v["fx"], "fy": v["fy"], "year": v["year"],
+                            "pictured": v["pictured"], "accept": [], "artist": c["artist"], "license": c["license"], "page": c["page"]}
+    for p in puzzles.values():
+        assert p["car"] in ids, p["id"]
+        for a in p["accept"]: assert a in ids, a
+    epoch = datetime.date(2026, 12, 1)
+    today_round = max(1, (datetime.date.today() - epoch).days + 1)
+    order = schedule(list(puzzles.values()), today_round)
+    json.dump(order, open("schedule.json", "w"), indent=0)
+    shutil.rmtree("site/p", ignore_errors=True); os.makedirs("site/p")
+    out = []
+    for pid in order:
+        p = dict(puzzles[pid]); img = p.pop("img")
+        h = hashlib.sha1(("dd-" + pid).encode()).hexdigest()[:12]
+        shutil.copyfile(img, f"site/p/{h}.jpg")
+        p["w"], p["h"] = Image.open(img).size
+        p["src"] = f"p/{h}.jpg"
+        out.append(p)
+    data = "const CARS=" + json.dumps(cars, ensure_ascii=False) + ";\nconst PUZZLES=" + json.dumps(out, ensure_ascii=False) + ";"
+    page = open("index.src.html").read().replace("/*DATA*/", data)
+    open("site/index.html", "w").write(page)
+    print(len(cars), "cars,", len(out), "puzzles,", len({p["car"] for p in out}), "answer nameplates")

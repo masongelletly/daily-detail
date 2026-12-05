@@ -1,0 +1,412 @@
+# Which nameplates get extra year-variant puzzles, in rough order of fame (earlier = picked first in each round).
+# id | cap (puzzles per nameplate, existing answer included, max 15) | Commons names (; separated, blank = "Make Model") | excluded words after the name | year limits (a-b)
+ford-mustang|15|Ford Mustang|II
+porsche-911|15|Porsche 911;Porsche 930;Porsche 964;Porsche 993;Porsche 996;Porsche 997;Porsche 991;Porsche 992|GT1
+corvette|15|Chevrolet Corvette|
+vw-beetle|15|Volkswagen Beetle;Volkswagen Käfer;Volkswagen Type 1;Volkswagen 1200;Volkswagen 1300;Volkswagen 1302;Volkswagen 1303||-1997
+chevrolet-camaro|12||
+golf|12|Volkswagen Golf;Volkswagen Rabbit;Volkswagen Golf GTI|Sportsvan Plus
+ford-f-150|12|Ford F-Series;Ford F-1;Ford F1;Ford F-100;Ford F100;Ford F-150;Ford F150;Ford F-250|Lightning Super Duty
+honda-civic|12|Honda Civic|
+bmw-3|12|BMW 3 Series;BMW E21;BMW E30;BMW E36;BMW E46;BMW 318i;BMW 320i;BMW 323i;BMW 325i;BMW 328i;BMW 330i|M3 Gran
+volkswagen-type-2-(bus)|10|Volkswagen Type 2;Volkswagen Transporter;Volkswagen T1;Volkswagen T2;Volkswagen T3;Volkswagen Kombi;Volkswagen Microbus;Volkswagen Bus||-1992
+corolla|10|Toyota Corolla|Levin Trueno AE86 Cross Verso
+toyota-land-cruiser|10|Toyota Land Cruiser|
+mercedes-benz-s-class|10|Mercedes-Benz S-Class;Mercedes-Benz W116;Mercedes-Benz W126;Mercedes-Benz W140;Mercedes-Benz W220;Mercedes-Benz W221;Mercedes-Benz W222;Mercedes-Benz W223;Mercedes-Benz 450 SEL;Mercedes-Benz 560 SEL|
+mercedes-benz-sl|10|Mercedes-Benz SL-Class;Mercedes-Benz SL;Mercedes-Benz 190 SL;Mercedes-Benz 230 SL;Mercedes-Benz 250 SL;Mercedes-Benz 280 SL;Mercedes-Benz 350 SL;Mercedes-Benz 450 SL;Mercedes-Benz 380 SL;Mercedes-Benz 560 SL;Mercedes-Benz 500 SL;Mercedes-Benz W113;Mercedes-Benz R107;Mercedes-Benz R129;Mercedes-Benz R230|SLC
+chevrolet-impala|10||
+ford-thunderbird|10||
+dodge-charger|10||
+pontiac-firebird|10|Pontiac Firebird;Pontiac Trans Am;Pontiac Firebird Trans Am|
+mini|8|Austin Mini;Morris Mini-Minor;Morris Mini;Austin Mini Cooper;Morris Mini Cooper;Rover Mini;Mini Cooper;Mini|Moke Countryman Paceman
+jeep-wrangler|8||
+range-rover|8|Range Rover;Land Rover Range Rover|Sport Evoque Velar
+chevrolet-c/k|8|Chevrolet C/K;Chevrolet C10;Chevrolet C-10;Chevrolet K10;Chevrolet C20;Chevrolet Cheyenne|
+fiat-500|8|Fiat 500|L X Topolino
+nissan-skyline|8|Nissan Skyline;Prince Skyline;Nissan Skyline GT-R|
+nissan-z-(fairlady-z)|8|Nissan Fairlady Z;Datsun 240Z;Datsun 260Z;Datsun 280Z;Datsun 280ZX;Nissan 300ZX;Nissan 350Z;Nissan 370Z;Nissan Z|
+cadillac-eldorado|8||
+cadillac-deville|8|Cadillac DeVille;Cadillac Coupe de Ville;Cadillac Sedan de Ville;Cadillac Coupe DeVille;Cadillac Sedan DeVille|
+chevrolet-bel-air|8||
+ford-bronco|8||II Sport
+jeep-cj|8|Jeep CJ;Jeep CJ-2A;Jeep CJ-3A;Jeep CJ-3B;Jeep CJ-5;Jeep CJ-7;Jeep CJ-8;Willys CJ-2A;Willys CJ-3A;Willys Jeep CJ-3B|
+toyota-hilux|8||
+bmw-5-series|8|BMW 5 Series;BMW E12;BMW E28;BMW E34;BMW E39;BMW E60;BMW 520i;BMW 525i;BMW 528i;BMW 530i;BMW 535i|Gran
+honda-accord|8||
+toyota-supra|8|Toyota Supra;Toyota Celica Supra|
+defender|6|Land Rover Defender;Land Rover 90;Land Rover 110;Land Rover Defender 90;Land Rover Defender 110|
+land-rover-series|6|Land Rover Series I;Land Rover Series II;Land Rover Series IIA;Land Rover Series III;Land Rover Series|
+g-class|6|Mercedes-Benz G-Class;Mercedes-Benz G-Klasse;Mercedes-Benz W460;Mercedes-Benz W463;Mercedes-Benz 230 GE;Mercedes-Benz G 500;Mercedes-AMG G 63|
+model-t|5|Ford Model T|
+citroen-2cv|5|Citroën 2CV|
+mx5|5|Mazda MX-5;Mazda Miata;Mazda MX-5 Miata;Eunos Roadster|
+mazda-rx-7|5|Mazda RX-7;Mazda Savanna RX-7;Efini RX-7|
+porsche-356|5|Porsche 356;Porsche 356A;Porsche 356B;Porsche 356C;Porsche 356 A;Porsche 356 B;Porsche 356 C|
+toyota-camry|5||
+chevrolet-silverado|5|Chevrolet Silverado;Chevrolet Silverado 1500|
+dodge-ram|5|Dodge Ram;Dodge Ram 1500;Ram 1500;Ram Pickup;Dodge Ram Pickup|
+mercedes-benz-e-class|5|Mercedes-Benz E-Class;Mercedes-Benz W124;Mercedes-Benz W210;Mercedes-Benz W211;Mercedes-Benz W212;Mercedes-Benz W213|
+chevrolet-suburban|5||
+lincoln-continental|5||Mark
+chevrolet-chevelle|5||
+pontiac-gto|5|Pontiac GTO;Pontiac Tempest GTO|
+plymouth-barracuda|5|Plymouth Barracuda;Plymouth 'Cuda|
+ford-falcon|4|Ford Falcon (USA);Ford Falcon|Australia (Australia) Argentina XY XA XB XC XD XE XF XG XH
+ford-galaxie|4|Ford Galaxie;Ford Galaxie 500|
+ford-fairlane|4||Australia (Australia)
+chevrolet-el-camino|4||
+chevrolet-nova|4|Chevrolet Nova;Chevrolet Chevy II;Chevy II Nova;Chevy II|
+ford-escort|5||
+ford-fiesta|4||
+volkswagen-polo|4||
+volkswagen-passat|4||
+toyota-celica|5||
+ford-transit|4||Connect Custom Courier Tourneo
+buick-riviera|4||
+citroën-ds|4|Citroën DS;Citroën ID;Citroën DS 19;Citroën DS 21;Citroën DS 23|
+renault-4|4|Renault 4;Renault 4L;Renault R4|
+fiat-panda|4||
+jaguar-xj|5|Jaguar XJ;Jaguar XJ6;Jaguar XJ12;Jaguar XJ8;Jaguar XJR|
+mitsubishi-pajero|4|Mitsubishi Pajero;Mitsubishi Montero;Mitsubishi Shogun|Sport iO Pinin Montero-Sport
+harley-davidson-sportster|4|Harley-Davidson Sportster;Harley-Davidson XL|
+honda-super-cub|4|Honda Super Cub;Honda C100;Honda C50;Honda C90|
+impreza|4|Subaru Impreza;Subaru Impreza WRX;Subaru WRX|
+lancer-evo|3|Mitsubishi Lancer Evolution|
+challenger|4|Dodge Challenger|
+jeep-grand-cherokee|4||
+jeep-cherokee|4||
+cadillac-escalade|4||
+ford-model-a|3||
+volkswagen-karmann-ghia|4|Volkswagen Karmann Ghia;Volkswagen Karmann-Ghia;Karmann Ghia;Volkswagen Type 14;Volkswagen Type 34|
+volvo-amazon|3|Volvo Amazon;Volvo 120;Volvo 121;Volvo 122;Volvo 122S;Volvo P120|
+volvo-240|3|Volvo 240;Volvo 244;Volvo 245;Volvo 242;Volvo 200 Series|
+saab-900|3|Saab 900|
+audi-quattro|3|Audi Quattro|
+audi-tt|3|Audi TT|
+bmw-2002|3|BMW 2002;BMW 02 Series;BMW 1602;BMW 2002 tii;BMW 2002 Turbo|
+bmw-m3|4|BMW M3|
+ford-gt|3|Ford GT;Ford GT40|
+cobra|3|Shelby Cobra;AC Cobra;AC Shelby Cobra|
+e-type|3|Jaguar E-Type;Jaguar XK-E|
+porsche-944|3||
+porsche-boxster|3||
+porsche-cayenne|3||
+porsche-928|3||
+porsche-914|2||
+countach|3|Lamborghini Countach|
+miura|2|Lamborghini Miura|
+ferrari-testarossa|3|Ferrari Testarossa|
+ferrari-308|3|Ferrari 308;Ferrari 308 GTB;Ferrari 308 GTS;Ferrari 308 GTSi;Ferrari 308 GTBi|
+ferrari-daytona|2|Ferrari Daytona;Ferrari 365 GTB/4;Ferrari 365 GTB4|
+ferrari-dino|2|Ferrari Dino;Dino 246 GT;Dino 206 GT;Dino 246 GTS;Ferrari Dino 246 GT|
+lamborghini-diablo|3||
+nsx|3|Honda NSX;Acura NSX|
+gtr|3|Nissan GT-R|
+peugeot-205|3|Peugeot 205|
+renault-5|3|Renault 5;Renault R5;Renault 5 Turbo;Renault Super 5|
+alpine-a110|3|Alpine A110;Renault Alpine A110|
+rr-phantom|3|Rolls-Royce Phantom|
+smart|2|Smart Fortwo;Smart ForTwo;Smart City-Coupé|
+prius|3|Toyota Prius|c v Alpha
+model-s|2|Tesla Model S|
+tesla-model-3|2||
+delorean|2|DeLorean DMC-12;DMC DeLorean|
+hummer-h1|2|Hummer H1|
+veyron|2|Bugatti Veyron|
+ferrari-f40|2|Ferrari F40|
+stratos|2|Lancia Stratos|
+fiat-124-spider|3|Fiat 124 Spider;Fiat 124 Sport Spider;Fiat Spider 2000|
+alfa-romeo-spider|3|Alfa Romeo Spider;Alfa Romeo Duetto|
+alfa-romeo-giulia|3||
+mg-mgb|4|MG MGB;MGB|GT
+triumph-spitfire|3||
+aston-martin-db5|2||
+volkswagen-type-181|2|Volkswagen Type 181;Volkswagen Thing;Volkswagen 181|
+volkswagen-new-beetle|3|Volkswagen New Beetle;Volkswagen Beetle||1998-
+volkswagen-jetta|3||
+volkswagen-scirocco|3||
+mercedes-benz-300-sl|2|Mercedes-Benz 300 SL;Mercedes-Benz W198|
+mercedes-benz-w123|3|Mercedes-Benz W123;Mercedes-Benz 200 D;Mercedes-Benz 240 D;Mercedes-Benz 300 D;Mercedes-Benz 230 E;Mercedes-Benz 280 E|
+mercedes-benz-190|2|Mercedes-Benz 190;Mercedes-Benz 190 E;Mercedes-Benz W201;Mercedes-Benz 190 D|
+mercedes-benz-unimog|3|Unimog;Mercedes-Benz Unimog|
+mercedes-benz-sprinter|2|Mercedes-Benz Sprinter;Dodge Sprinter;Freightliner Sprinter|
+bmw-7-series|3|BMW 7 Series;BMW E23;BMW E32;BMW E38;BMW E65;BMW 735i;BMW 750i;BMW 740i|
+bmw-z3|2||
+bmw-z4|2||
+bmw-x5|2||
+bmw-8-series|2|BMW 8 Series;BMW E31;BMW 850i;BMW 850Ci;BMW 850CSi|
+bmw-3.0-cs|2|BMW E9;BMW 3.0 CS;BMW 3.0 CSL;BMW 2800 CS;BMW 3.0 CSi|
+bmw-isetta|2|BMW Isetta;Isetta|
+audi-100|3||
+audi-80|3||
+audi-a4|3||
+audi-r8|2||
+opel-manta|2||
+opel-kadett|3||
+opel-gt|2||
+opel-corsa|2|Opel Corsa;Vauxhall Corsa|
+trabant-601|2|Trabant 601;Trabant P601|
+chevrolet-corvair|3||
+chevrolet-monte-carlo|3||
+chevrolet-caprice|3||
+chevrolet-blazer|3|Chevrolet Blazer;Chevrolet K5 Blazer|
+chevrolet-tahoe|2||
+chevrolet-advance-design|3|Chevrolet 3100;Chevrolet Advance Design;Chevrolet 3600|
+ford-torino|3|Ford Torino;Ford Gran Torino|
+ford-crown-victoria|2|Ford Crown Victoria;Ford Crown Victoria Police Interceptor|
+ford-ranger|3||
+ford-explorer|3||
+ford-taurus|2||
+ford-pinto|2||
+ford-capri|3||
+ford-cortina|3||
+ford-sierra|2||
+ford-focus|3||
+dodge-viper|3||
+dodge-dart|3||
+dodge-coronet|3||
+dodge-power-wagon|2||
+dodge-caravan|2|Dodge Caravan;Dodge Grand Caravan|
+plymouth-road-runner|3||
+plymouth-fury|3||
+chrysler-300|3|Chrysler 300;Chrysler 300C;Chrysler 300M|
+chrysler-pt-cruiser|2||
+pontiac-fiero|2||
+pontiac-bonneville|3||
+oldsmobile-cutlass|3|Oldsmobile Cutlass;Oldsmobile Cutlass Supreme;Oldsmobile 442;Oldsmobile 4-4-2|
+oldsmobile-toronado|2||
+buick-regal|2|Buick Regal;Buick Grand National;Buick GNX|
+buick-electra|2|Buick Electra;Buick Electra 225|
+buick-roadmaster|2||
+cadillac-fleetwood|2||
+cadillac-series-62|2||
+lincoln-town-car|2||
+lincoln-navigator|2||
+amc-gremlin|2||
+amc-javelin|2||
+amc-pacer|2||
+amc-eagle|1||
+jeep-wagoneer|3|Jeep Wagoneer;Jeep Grand Wagoneer|
+willys-mb|1|Willys MB;Ford GPW;Willys Jeep MB|
+studebaker-champion|2||
+studebaker-avanti|1||
+tucker-48|1|Tucker 48;Tucker Torpedo|
+hudson-hornet|2||
+nash-metropolitan|2|Nash Metropolitan;Metropolitan|
+duesenberg-model-j|2|Duesenberg Model J;Duesenberg SJ;Duesenberg J|
+cord-810|1|Cord 810;Cord 812|
+checker-marathon|2|Checker Marathon;Checker A11;Checker Taxi|
+hummer-h2|2||
+tesla-model-x|1||
+tesla-model-y|1||
+tesla-roadster|1||
+rivian-r1t|1|Rivian R1T|
+gmc-sierra|2||
+international-scout|2|International Scout;International Harvester Scout;International Scout II;International Scout 800|
+peterbilt-379|2||
+kenworth-w900|2|Kenworth W900;Kenworth W900L;Kenworth W900B|
+harley-davidson-electra-glide|3|Harley-Davidson Electra Glide;Harley-Davidson FLH;Harley-Davidson Ultra Classic Electra Glide|
+harley-davidson-fat-boy|2|Harley-Davidson Fat Boy;Harley-Davidson FLSTF|
+indian-chief|3||
+indian-scout|2||
+porsche-550-spyder|1|Porsche 550;Porsche 550 Spyder|
+porsche-959|1||
+porsche-carrera-gt|1||
+porsche-918-spyder|1||
+porsche-macan|1||
+porsche-taycan|1||
+volkswagen-type-3|2||
+volkswagen-kübelwagen|1|Volkswagen Kübelwagen;Volkswagen Type 82;Kübelwagen|
+volkswagen-corrado|2||
+volkswagen-id.-buzz|1|Volkswagen ID. Buzz;Volkswagen ID.Buzz|
+bmw-507|1||
+bmw-m1|1||
+bmw-i8|1||
+bmw-gs|3|BMW R 1200 GS;BMW R1200GS;BMW R 80 G/S;BMW R 1150 GS;BMW R 1100 GS;BMW R 1250 GS;BMW R 100 GS|
+mercedes-benz-amg-gt|1|Mercedes-AMG GT;Mercedes-Benz AMG GT|
+mercedes-benz-actros|2||
+wartburg-353|2||
+messerschmitt-kr200|1|Messerschmitt KR200;Messerschmitt KR 200;Messerschmitt Kabinenroller|
+ferrari-250-gto|1||
+ferrari-328|2|Ferrari 328;Ferrari 328 GTB;Ferrari 328 GTS|
+ferrari-288-gto|1||
+ferrari-f355|2|Ferrari F355;Ferrari F355 Berlinetta;Ferrari F355 Spider;Ferrari F355 GTS|
+ferrari-360|2|Ferrari 360;Ferrari 360 Modena;Ferrari 360 Spider|
+ferrari-f430|2||
+ferrari-f50|1||
+ferrari-enzo|1||
+ferrari-458-italia|1|Ferrari 458 Italia;Ferrari 458;Ferrari 458 Spider|
+ferrari-laferrari|1||
+lamborghini-murciélago|2||
+lamborghini-gallardo|2||
+lamborghini-aventador|2||
+lamborghini-huracán|2||
+lamborghini-urus|1||
+lamborghini-lm002|1||
+fiat-600|2||Multipla
+fiat-x1/9|2||
+fiat-uno|2||
+fiat-multipla|1||
+alfa-romeo-montreal|1||
+alfa-romeo-4c|1||
+lancia-delta|3||
+lancia-fulvia|2||
+lancia-aurelia|1||
+maserati-quattroporte|3||
+maserati-ghibli|2||
+maserati-bora|1||
+maserati-mc12|1||
+de-tomaso-pantera|2||
+pagani-zonda|1||
+pagani-huayra|1||
+piaggio-vespa|3|Vespa;Piaggio Vespa|
+piaggio-ape|2|Piaggio Ape;Ape|
+innocenti-lambretta|2|Lambretta;Innocenti Lambretta|
+ducati-monster|2||
+ducati-916|2|Ducati 916;Ducati 996;Ducati 998|
+ducati-panigale|2|Ducati Panigale;Ducati 1199 Panigale;Ducati 1299 Panigale;Ducati Panigale V4;Ducati 959 Panigale;Ducati 899 Panigale|
+ducati-scrambler|2||
+moto-guzzi-v7|2||
+mv-agusta-f4|1||
+jaguar-xk120|2|Jaguar XK120;Jaguar XK 120|
+jaguar-mark-2|2|Jaguar Mark 2;Jaguar Mk2;Jaguar Mark II|
+jaguar-xjs|2|Jaguar XJS;Jaguar XJ-S|
+jaguar-xj220|1||
+jaguar-f-type|2||
+aston-martin-db4|1||
+aston-martin-v8|2|Aston Martin V8;Aston Martin V8 Vantage|
+aston-martin-db7|2||
+aston-martin-db9|2||
+aston-martin-vantage|2|Aston Martin Vantage;Aston Martin V8 Vantage;Aston Martin V12 Vantage||2005-
+aston-martin-db11|1||
+land-rover-discovery|3||Sport
+rolls-royce-silver-ghost|2||
+rolls-royce-silver-cloud|2||
+rolls-royce-silver-shadow|2||
+rolls-royce-cullinan|1||
+bentley-continental-gt|2||
+bentley-mulsanne|2||
+lotus-seven|2|Lotus Seven;Lotus 7;Caterham Seven;Caterham 7|
+lotus-elan|2||
+lotus-esprit|2||
+lotus-elise|2||
+lotus-evora|1||
+mg-mga|2|MG MGA;MGA|
+mg-midget|2||
+triumph-tr6|2||
+triumph-stag|1||
+austin-healey-3000|2||
+austin-healey-sprite|2||
+austin-healey-100|1||
+austin-seven|2|Austin Seven;Austin 7|
+austin-fx4|2|Austin FX4;Carbodies FX4;LTI FX4|
+morris-minor|3||
+morgan-plus-4|2||
+reliant-robin|1||
+mclaren-f1|1|McLaren F1|
+mclaren-p1|1||
+mclaren-mp4-12c|1|McLaren MP4-12C;McLaren 12C|
+mclaren-720s|1||
+aec-routemaster|2||
+mini-hatch-(modern)|3|Mini Hatch;Mini Cooper;Mini One;Mini Cooper S|Countryman Paceman Clubman Coupé Roadster Moke|2001-
+triumph-bonneville|2||
+norton-commando|2||
+bsa-gold-star|1||
+vincent-black-shadow|1||
+royal-enfield-bullet|2||
+citroën-traction-avant|2|Citroën Traction Avant;Citroën 11 CV;Citroën 7 CV|
+citroën-h-van|2|Citroën H Van;Citroën Type H;Citroën HY|
+citroën-ami|1|Citroën Ami;Citroën Ami 6;Citroën Ami 8|
+citroën-méhari|1||
+citroën-sm|1||
+citroën-cx|2||
+citroën-bx|1||
+peugeot-504|2||
+peugeot-404|2||
+peugeot-403|1||
+peugeot-405|1||
+peugeot-206|2||
+renault-clio|2||
+renault-twingo|2||
+renault-dauphine|2||
+renault-16|1|Renault 16;Renault R16|
+renault-espace|1||
+bugatti-type-35|1||
+bugatti-type-57|1||
+bugatti-chiron|1||
+toyota-2000gt|1||
+toyota-mr2|3||
+toyota-4runner|2||
+toyota-rav4|2||
+toyota-tacoma|2||
+toyota-fj-cruiser|1||
+toyota-hiace|2|Toyota HiAce;Toyota Hiace|
+toyota-crown|2||Majesta Comfort
+toyota-century|1||
+ae86|1|Toyota Corolla Levin;Toyota Sprinter Trueno;Toyota AE86|
+lexus-ls|2|Lexus LS;Lexus LS 400;Lexus LS400;Lexus LS 430;Lexus LS 460|
+lexus-lfa|1||
+nissan-silvia|2||
+nissan-patrol|2|Nissan Patrol;Datsun Patrol|
+nissan-figaro|1||
+nissan-leaf|1||
+datsun-510|1|Datsun 510;Datsun Bluebird 510;Datsun 1600|
+honda-s2000|2||
+honda-prelude|2||
+honda-cr-x|2|Honda CR-X;Honda CRX;Honda Civic CRX|
+honda-integra|2|Honda Integra;Acura Integra|
+honda-beat|1||
+honda-cb750|2|Honda CB750;Honda CB 750;Honda Dream CB750|
+honda-gold-wing|2|Honda Gold Wing;Honda GL1000;Honda GL1100;Honda GL1500;Honda GL1800|
+honda-cbr900rr|2|Honda CBR900RR;Honda CBR1000RR;Honda Fireblade;Honda CBR929RR;Honda CBR954RR|
+mazda-rx-8|1||
+mazda-cosmo|1|Mazda Cosmo;Mazda Cosmo Sport|
+mitsubishi-3000gt|1|Mitsubishi 3000GT;Mitsubishi GTO|
+mitsubishi-delica|1||
+subaru-forester|2||
+subaru-legacy|2||
+subaru-360|1||
+subaru-brz|1||
+suzuki-jimny|3|Suzuki Jimny;Suzuki Samurai;Suzuki SJ410;Suzuki SJ413|
+suzuki-cappuccino|1||
+suzuki-katana|1|Suzuki Katana;Suzuki GSX1100S Katana;Suzuki GSX 1100 S Katana|
+suzuki-gsx-r750|1||
+suzuki-hayabusa|2|Suzuki Hayabusa;Suzuki GSX1300R Hayabusa;Suzuki GSX1300R|
+kawasaki-z1|1|Kawasaki Z1;Kawasaki 900 Z1;Kawasaki Z900|
+kawasaki-ninja|2|Kawasaki Ninja;Kawasaki GPZ900R;Kawasaki ZX-6R;Kawasaki ZX-10R;Kawasaki Ninja ZX-6R;Kawasaki Ninja ZX-10R;Kawasaki Ninja H2|
+yamaha-v-max|1|Yamaha V-Max;Yamaha VMAX;Yamaha VMX12|
+yamaha-yzf-r1|2||
+daihatsu-copen|1||
+volvo-p1800|2|Volvo P1800;Volvo 1800;Volvo 1800S;Volvo 1800ES;Volvo P1800ES|
+volvo-pv444|2|Volvo PV444;Volvo PV544;Volvo PV 444;Volvo PV 544|
+volvo-140|2|Volvo 140;Volvo 142;Volvo 144;Volvo 145|
+volvo-740|2|Volvo 740;Volvo 760;Volvo 700 series|
+volvo-850|1||
+volvo-xc90|2||
+volvo-fh|1|Volvo FH;Volvo FH12;Volvo FH16;Volvo FH13|
+saab-99|2||
+saab-96|2||
+koenigsegg-agera|1||
+hyundai-pony|1||
+hyundai-ioniq-5|1||
+kia-soul|1||
+lada-niva|2|Lada Niva;VAZ-2121;Lada 4x4|
+lada-riva|2|Lada Riva;VAZ-2105;VAZ-2107;Lada 2107;Lada 2105|
+uaz-469|1|UAZ-469;UAZ 469;UAZ-3151;UAZ Hunter|
+uaz-452|1|UAZ-452;UAZ 452;UAZ-3909|
+gaz-volga|2|GAZ-21;GAZ-24;GAZ Volga;GAZ-3102|
+tatra-603|1|Tatra 603;Tatra T603|
+škoda-octavia|2||
+zastava-koral|1|Zastava Koral;Yugo;Zastava Yugo;Yugo 45;Yugo GV|
+dacia-1300|1|Dacia 1300;Dacia 1310|
+dacia-duster|1||
+hindustan-ambassador|1||
+tata-nano|1||
+holden-commodore|2||
+holden-monaro|1||
+seat-600|1|SEAT 600;Seat 600|
+seat-ibiza|2|SEAT Ibiza;Seat Ibiza|
+ktm-duke|1|KTM Duke;KTM 390 Duke;KTM 690 Duke;KTM 125 Duke;KTM 990 Super Duke;KTM 1290 Super Duke R|
+steyr-puch-haflinger|1|Steyr-Puch Haflinger;Puch Haflinger|
+steyr-puch-pinzgauer|1|Steyr-Puch Pinzgauer;Pinzgauer|
+cybertruck|1|Tesla Cybertruck|

@@ -1,0 +1,259 @@
+# Extra guessable nameplates, same format as DECOYS in build.py:
+# make|model|country|first year|last year or blank|aliases[|explicit id]
+Ford|Model A|US|1927|1931|
+Ford|Fairlane|US|1955|1970|
+Ford|Galaxie|US|1959|1974|galaxie 500
+Ford|Falcon|US|1960|1970|
+Ford|Torino|US|1968|1976|gran torino
+Ford|Crown Victoria|US|1992|2011|crown vic police interceptor
+Ford|Ranger|US|1983||pickup truck
+Ford|Taurus|US|1986|2019|
+Ford|Pinto|US|1971|1980|
+Ford|Cortina|US|1962|1982|
+Ford|Transit|US|1965||van
+Chevrolet|C/K|US|1960|2002|c10 c 10 k10 pickup truck chevy
+Chevrolet|Advance Design|US|1947|1955|3100 3600 pickup truck chevy
+Chevrolet|Nova|US|1962|1979|chevy ii chevy
+Chevrolet|El Camino|US|1959|1987|chevy
+Chevrolet|Corvair|US|1960|1969|chevy
+Chevrolet|Suburban|US|1935||chevy
+Chevrolet|Tahoe|US|1995||chevy
+Chevrolet|Blazer|US|1969||k5 chevy
+Chevrolet|Monte Carlo|US|1970|2007|chevy
+Chevrolet|Caprice|US|1965|2017|chevy
+Dodge|Ram|US|1981||ram 1500 pickup truck
+Dodge|Dart|US|1960|1976|
+Dodge|Coronet|US|1949|1976|super bee
+Dodge|Power Wagon|US|1945|1980|
+Dodge|Caravan|US|1984|2020|grand caravan minivan
+Plymouth|Road Runner|US|1968|1980|
+Plymouth|Fury|US|1955|1978|christine
+Chrysler|300|US|1955||300c letter series
+Chrysler|PT Cruiser|US|2000|2010|
+Pontiac|Fiero|US|1984|1988|
+Pontiac|Bonneville|US|1957|2005|
+Pontiac|Aztek|US|2001|2005|
+Oldsmobile|Cutlass|US|1961|1999|442 supreme olds
+Oldsmobile|Toronado|US|1966|1992|olds
+Buick|Regal|US|1973||grand national gnx
+Buick|Electra|US|1959|1990|deuce and a quarter
+Buick|Roadmaster|US|1936|1996|
+Cadillac|DeVille|US|1949|2005|coupe de ville sedan de ville caddy
+Cadillac|Fleetwood|US|1935|1996|caddy
+Cadillac|Series 62|US|1940|1964|caddy
+Lincoln|Continental|US|1939|2020|
+Lincoln|Town Car|US|1981|2011|
+Lincoln|Navigator|US|1998||
+AMC|Gremlin|US|1970|1978|american motors
+AMC|Javelin|US|1968|1974|american motors
+AMC|Pacer|US|1975|1980|american motors
+AMC|Eagle|US|1980|1988|american motors
+Jeep|Cherokee|US|1974||xj
+Jeep|Wagoneer|US|1963|1991|grand wagoneer
+Willys|MB|US|1941|1945|jeep ford gpw military
+Studebaker|Champion|US|1939|1958|
+Studebaker|Avanti|US|1962|1963|
+Tucker|48|US|1947|1949|torpedo
+Hudson|Hornet|US|1951|1957|
+Nash|Metropolitan|US|1953|1961|austin
+Duesenberg|Model J|US|1928|1937|duesy
+Cord|810|US|1936|1937|812
+Checker|Marathon|US|1961|1982|taxi cab
+Hummer|H2|US|2002|2009|
+Tesla|Model Y|US|2020||
+GMC|Sierra|US|1987||pickup truck
+International|Scout|US|1961|1980|harvester ih
+Peterbilt|379|US|1987|2007|semi truck
+Kenworth|W900|US|1961||semi truck
+Harley-Davidson|Sportster|US|1957||harley motorcycle xl
+Harley-Davidson|Electra Glide|US|1965||harley motorcycle touring
+Harley-Davidson|Fat Boy|US|1990||harley motorcycle softail
+Indian|Chief|US|1922||motorcycle
+Indian|Scout|US|1920||motorcycle
+Porsche|550 Spyder|DE|1953|1956|
+Porsche|914|DE|1969|1976|
+Porsche|928|DE|1977|1995|
+Porsche|959|DE|1986|1993|
+Porsche|Carrera GT|DE|2003|2007|
+Porsche|918 Spyder|DE|2013|2015|
+Porsche|Macan|DE|2014||
+Porsche|Taycan|DE|2019||
+Volkswagen|Karmann Ghia|DE|1955|1974|type 14 type 34 vw
+Volkswagen|Type 3|DE|1961|1973|squareback fastback notchback 1500 1600 vw
+Volkswagen|Type 181|DE|1968|1983|thing kurierwagen safari trekker vw
+Volkswagen|Kübelwagen|DE|1940|1945|type 82 kubelwagen vw
+Volkswagen|Jetta|DE|1979||vento bora vw
+Volkswagen|Corrado|DE|1988|1995|vw
+Volkswagen|New Beetle|DE|1997|2019|beetle a5 vw
+Volkswagen|ID. Buzz|DE|2022||id buzz vw
+Audi|80|DE|1966|1996|
+Audi|100|DE|1968|1994|
+Audi|A4|DE|1994||
+BMW|5 Series|DE|1972||
+BMW|7 Series|DE|1977||
+BMW|8 Series|DE|1989||
+BMW|507|DE|1956|1959|
+BMW|3.0 CS|DE|1968|1975|e9 csl batmobile
+BMW|M1|DE|1978|1981|
+BMW|Z3|DE|1995|2002|
+BMW|X5|DE|1999||
+BMW|GS|DE|1980||motorcycle r 80 g/s r 1200 gs adventure
+Mercedes-Benz|SL|DE|1954||sl class roadster pagoda 190 sl 280 sl merc
+Mercedes-Benz|W123|DE|1976|1986|200 230 240d 300d merc
+Mercedes-Benz|190|DE|1982|1993|190e w201 baby benz merc
+Mercedes-Benz|E-Class|DE|1993||w124 w210 merc
+Mercedes-Benz|Sprinter|DE|1995||van merc
+Mercedes-Benz|Unimog|DE|1948||truck
+Mercedes-Benz|Actros|DE|1996||truck lorry
+Opel|GT|DE|1968|1973|
+Opel|Kadett|DE|1936|1991|vauxhall
+Opel|Corsa|DE|1982||vauxhall nova
+Wartburg|353|DE|1966|1988|
+Messerschmitt|KR200|DE|1955|1964|bubble car kabinenroller
+Ferrari|Dino|IT|1967|1974|246 gt 206
+Ferrari|308|IT|1975|1985|gtb gts magnum
+Ferrari|328|IT|1985|1989|
+Ferrari|288 GTO|IT|1984|1987|gto
+Ferrari|F355|IT|1994|1999|355
+Ferrari|F50|IT|1995|1997|
+Ferrari|360|IT|1999|2005|modena
+Ferrari|F430|IT|2004|2009|430
+Ferrari|LaFerrari|IT|2013|2018|
+Lamborghini|LM002|IT|1986|1993|rambo lambo
+Lamborghini|Murciélago|IT|2001|2010|murcielago
+Lamborghini|Gallardo|IT|2003|2013|
+Lamborghini|Urus|IT|2018||
+Fiat|600|IT|1955|1969|seicento
+Fiat|124 Spider|IT|1966|2020|
+Fiat|X1/9|IT|1972|1989|x19
+Fiat|Uno|IT|1983|2013|
+Fiat|Multipla|IT|1998|2010|
+Alfa Romeo|Montreal|IT|1970|1977|
+Alfa Romeo|4C|IT|2013|2020|
+Lancia|Aurelia|IT|1950|1958|
+Lancia|Fulvia|IT|1963|1976|
+Maserati|Quattroporte|IT|1963||
+Maserati|Ghibli|IT|1967||
+Maserati|Bora|IT|1971|1978|
+Maserati|MC12|IT|2004|2005|
+De Tomaso|Pantera|IT|1971|1992|
+Pagani|Huayra|IT|2011||
+Piaggio|Vespa|IT|1946||scooter
+Piaggio|Ape|IT|1948||three wheeler
+Innocenti|Lambretta|IT|1947|1971|scooter
+Ducati|Scrambler|IT|1962||motorcycle
+Ducati|Monster|IT|1993||motorcycle
+Ducati|916|IT|1994|1998|motorcycle 996 998
+Ducati|Panigale|IT|2011||motorcycle 1199 1299 v4
+Moto Guzzi|V7|IT|1967||motorcycle
+MV Agusta|F4|IT|1997||motorcycle
+Jaguar|XK120|UK|1948|1954|xk 120
+Jaguar|Mark 2|UK|1959|1967|mk2 mark ii
+Jaguar|XJS|UK|1975|1996|xj s xj-s
+Jaguar|XJ220|UK|1992|1994|
+Aston Martin|DB4|UK|1958|1963|
+Aston Martin|V8|UK|1969|1989|v8 vantage
+Aston Martin|DB7|UK|1994|2004|
+Aston Martin|Vantage|UK|2005||
+Aston Martin|DB11|UK|2016|2023|
+Land Rover|Series|UK|1948|1985|series i ii iii landrover
+Rolls-Royce|Silver Ghost|UK|1907|1926|rolls royce
+Rolls-Royce|Silver Cloud|UK|1955|1966|rolls royce
+Rolls-Royce|Silver Shadow|UK|1965|1980|rolls royce
+Bentley|Mulsanne|UK|1980|2020|
+Lotus|Seven|UK|1957|1972|caterham super seven
+Lotus|Elan|UK|1962|1995|
+Lotus|Evora|UK|2009|2021|
+MG|MGA|UK|1955|1962|
+MG|Midget|UK|1961|1980|
+Triumph|TR6|UK|1968|1976|
+Triumph|Stag|UK|1970|1978|
+Austin-Healey|100|UK|1953|1956|big healey
+Austin-Healey|3000|UK|1959|1967|big healey
+Austin-Healey|Sprite|UK|1958|1971|frogeye bugeye
+Austin|Seven|UK|1923|1939|baby austin
+Austin|FX4|UK|1958|1997|london taxi black cab
+Morris|Minor|UK|1948|1971|moggie traveller
+Morgan|Plus 4|UK|1950||
+Reliant|Robin|UK|1973|2002|three wheeler
+McLaren|MP4-12C|UK|2011|2014|12c
+McLaren|720S|UK|2017|2023|
+AEC|Routemaster|UK|1956|1968|london bus double decker
+Triumph|Bonneville|UK|1959||motorcycle
+Norton|Commando|UK|1967|1977|motorcycle
+BSA|Gold Star|UK|1938|1963|motorcycle
+Vincent|Black Shadow|UK|1948|1955|motorcycle
+Royal Enfield|Bullet|UK|1932||motorcycle
+Citroën|H Van|FR|1947|1981|type h hy citroen
+Citroën|Ami|FR|1961|1978|citroen
+Citroën|Méhari|FR|1968|1988|mehari citroen
+Citroën|SM|FR|1970|1975|citroen
+Citroën|CX|FR|1974|1991|citroen
+Citroën|BX|FR|1982|1994|citroen
+Peugeot|403|FR|1955|1966|columbo
+Peugeot|404|FR|1960|1975|
+Peugeot|405|FR|1987|1997|
+Renault|Dauphine|FR|1956|1967|
+Renault|16|FR|1965|1980|r16
+Renault|Espace|FR|1984||
+Bugatti|Type 35|FR|1924|1930|
+Bugatti|Type 57|FR|1934|1940|atlantic
+Toyota|Crown|JP|1955||
+Toyota|Century|JP|1967||
+Toyota|Celica|JP|1970|2006|
+Toyota|MR2|JP|1984|2007|
+Toyota|4Runner|JP|1984||hilux surf
+Toyota|RAV4|JP|1994||
+Toyota|Tacoma|JP|1995||pickup truck
+Toyota|FJ Cruiser|JP|2006|2022|
+Toyota|HiAce|JP|1967||van
+Lexus|LS|JP|1989||ls400
+Nissan|Patrol|JP|1951||safari
+Nissan|Figaro|JP|1991|1991|
+Nissan|Leaf|JP|2010||
+Datsun|510|JP|1968|1973|bluebird
+Honda|Prelude|JP|1978|2001|
+Honda|CR-X|JP|1983|1991|crx
+Honda|Integra|JP|1985||acura type r
+Honda|Beat|JP|1991|1996|
+Honda|Super Cub|JP|1958||cub c50 c90 motorcycle
+Honda|CB750|JP|1969|2003|motorcycle
+Honda|Gold Wing|JP|1975||goldwing motorcycle
+Honda|CBR900RR|JP|1992||fireblade cbr1000rr motorcycle
+Mazda|Cosmo|JP|1967|1996|
+Mitsubishi|3000GT|JP|1990|2000|gto
+Mitsubishi|Delica|JP|1968||van
+Subaru|360|JP|1958|1971|
+Subaru|Legacy|JP|1989||outback
+Subaru|BRZ|JP|2012||gt86 86 gr86
+Suzuki|Cappuccino|JP|1991|1997|
+Suzuki|Katana|JP|1981||gsx motorcycle
+Suzuki|GSX-R750|JP|1985||gixxer motorcycle
+Suzuki|Hayabusa|JP|1999||gsx1300r motorcycle
+Kawasaki|Z1|JP|1972|1976|900 z900 motorcycle
+Kawasaki|Ninja|JP|1984||zx motorcycle gpz
+Yamaha|V-Max|JP|1985||vmax motorcycle
+Yamaha|YZF-R1|JP|1998||r1 motorcycle
+Daihatsu|Copen|JP|2002||
+Volvo|PV444|SE|1947|1965|pv544 544
+Volvo|Amazon|SE|1956|1970|120 122 p120
+Volvo|140|SE|1966|1974|142 144 145
+Volvo|740|SE|1982|1992|700 760
+Volvo|850|SE|1991|1997|
+Volvo|FH|SE|1993||truck lorry
+Saab|96|SE|1960|1980|
+Hyundai|Ioniq 5|KR|2021||
+UAZ|469|RU|1972||hunter
+UAZ|452|RU|1965||bukhanka loaf van
+GAZ|Volga|RU|1956|2010|21 24
+Tatra|603|CZ|1956|1975|
+Zastava|Koral|RS|1980|2008|yugo 45 55
+Dacia|1300|RO|1969|2004|1310
+Dacia|Duster|RO|2010||
+Hindustan|Ambassador|IN|1958|2014|amby
+Holden|Monaro|AU|1968|2005|
+SEAT|600|ES|1957|1973|seiscientos
+SEAT|Ibiza|ES|1984||
+KTM|Duke|AT|1994||motorcycle 390 690
+Steyr-Puch|Haflinger|AT|1959|1974|
+Steyr-Puch|Pinzgauer|AT|1971|2000|

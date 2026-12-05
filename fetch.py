@@ -1,6 +1,6 @@
 import urllib.error, json, sys, time, urllib.parse, urllib.request, re, html
 
-UA = "daily-car-trivia-builder/1.0 (personal project)"
+UA = "DailyDetailBuilder/1.0 (clashgelletly@gmail.com) python-urllib"
 API = "https://en.wikipedia.org/w/api.php"
 
 ARTICLES = {
